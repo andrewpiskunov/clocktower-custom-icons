@@ -17,7 +17,8 @@ BOTC **не используются**).
 
 ```
 clocktower-custom-icons/
-├── poka_smert_ne_razluchit_nas_pocket_grimoire_with_embedded_images.json   # иконки встроены (data URI)
+├── poka_smert_ne_razluchit_nas_pocket_grimoire_with_icons.json            # основной файл (иконки встроены, data URI)
+├── poka_smert_ne_razluchit_nas_pocket_grimoire_with_embedded_images.json   # копия основного (иконки встроены)
 ├── poka_smert_ne_razluchit_nas_pocket_grimoire_with_external_images.json   # иконки по URL (нужен хостинг)
 ├── icons/                                                                  # 25 SVG-иконок
 │   ├── nevesta.svg
@@ -130,7 +131,7 @@ python3 build.py
 ## Ночной порядок
 
 **Первая ночь:** Закат → Интриганы → Разрушитель → Невеста → Свидетель →
-Фотограф → Ювелир → Свадебный аферист → Разлучник → Брачный аферист → Рассвет.
+Фотограф → Ювелир → Фальшивый родственник → Разлучник → Брачный аферист → Рассвет.
 
 **Последующие ночи:** Закат → Завистливая подружка → Жених → Подружка невесты →
 Распорядитель церемонии → Ведущий → Регистратор → Сплетница → Разрушитель →

@@ -341,10 +341,10 @@
     "image": "data:image/svg+xml;utf8,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%20100%20100%22%20fill%3D%22none%22%20stroke%3D%22%23dc2626%22%20stroke-width%3D%225%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%3E%3Cpath%20d%3D%22M28%2050%20Q50%2040%2072%2050%20Q50%2064%2028%2050%20Z%22%2F%3E%3Cline%20x1%3D%2228%22%20y1%3D%2250%22%20x2%3D%2272%22%20y2%3D%2250%22%2F%3E%3Cline%20x1%3D%2276%22%20y1%3D%2244%22%20x2%3D%2287%22%20y2%3D%2242%22%2F%3E%3Cline%20x1%3D%2276%22%20y1%3D%2252%22%20x2%3D%2288%22%20y2%3D%2255%22%2F%3E%3C%2Fsvg%3E"
   },
   {
-    "id": "svadebnyy_aferist",
+    "id": "falshivyy_rodstvennik",
     "edition": "custom",
     "firstNight": 44,
-    "firstNightReminder": "Свадебный аферист выбирает добрую роль не в игре. Запомните её и поставьте «Ложная роль».",
+    "firstNightReminder": "Фальшивый родственник выбирает добрую роль не в игре. Запомните её и поставьте «Ложная роль».",
     "otherNight": 0,
     "otherNightReminder": "",
     "reminders": [
@@ -352,10 +352,10 @@
     ],
     "remindersGlobal": [],
     "setup": false,
-    "name": "Свадебный аферист",
+    "name": "Фальшивый родственник",
     "team": "minion",
     "ability": "Вступление: выберите добрую роль, отсутствующую в игре. До конца игры вы можете определяться как эта роль.",
-    "image": "data:image/svg+xml;utf8,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%20100%20100%22%20fill%3D%22none%22%20stroke%3D%22%23dc2626%22%20stroke-width%3D%225%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%3E%3Cpath%20d%3D%22M18%2042%20Q18%2030%2034%2032%20Q50%2036%2066%2032%20Q82%2030%2082%2042%20Q82%2060%2064%2062%20Q50%2056%2036%2062%20Q18%2060%2018%2042%20Z%22%2F%3E%3Cellipse%20cx%3D%2236%22%20cy%3D%2244%22%20rx%3D%227%22%20ry%3D%225%22%2F%3E%3Cellipse%20cx%3D%2264%22%20cy%3D%2244%22%20rx%3D%227%22%20ry%3D%225%22%2F%3E%3Cpath%20d%3D%22M50%2034%20L46%2024%22%2F%3E%3Cpath%20d%3D%22M50%2034%20L54%2024%22%2F%3E%3C%2Fsvg%3E"
+    "image": "data:image/svg+xml;utf8,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%20100%20100%22%20fill%3D%22none%22%20stroke%3D%22%23dc2626%22%20stroke-width%3D%225%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%3E%3Cpath%20d%3D%22M50%2020%20L80%2030%20L80%2054%20Q80%2078%2050%2090%20Q20%2078%2020%2054%20L20%2030%20Z%22%2F%3E%3Cpath%20d%3D%22M34%2050%20Q34%2044%2042%2045%20Q50%2048%2058%2045%20Q66%2044%2066%2050%20Q66%2058%2057%2059%20Q50%2055%2043%2059%20Q34%2058%2034%2050%20Z%22%2F%3E%3Ccircle%20cx%3D%2242%22%20cy%3D%2250%22%20r%3D%222.5%22%2F%3E%3Ccircle%20cx%3D%2258%22%20cy%3D%2250%22%20r%3D%222.5%22%2F%3E%3Cline%20x1%3D%2250%22%20y1%3D%2264%22%20x2%3D%2250%22%20y2%3D%2274%22%2F%3E%3C%2Fsvg%3E"
   },
   {
     "id": "razluchnik",

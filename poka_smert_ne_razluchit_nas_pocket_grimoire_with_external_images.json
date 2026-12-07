@@ -341,10 +341,10 @@
     "image": "https://andrewpiskunov.github.io/clocktower-custom-icons/icons/spletnica.svg"
   },
   {
-    "id": "svadebnyy_aferist",
+    "id": "falshivyy_rodstvennik",
     "edition": "custom",
     "firstNight": 44,
-    "firstNightReminder": "Свадебный аферист выбирает добрую роль не в игре. Запомните её и поставьте «Ложная роль».",
+    "firstNightReminder": "Фальшивый родственник выбирает добрую роль не в игре. Запомните её и поставьте «Ложная роль».",
     "otherNight": 0,
     "otherNightReminder": "",
     "reminders": [
@@ -352,10 +352,10 @@
     ],
     "remindersGlobal": [],
     "setup": false,
-    "name": "Свадебный аферист",
+    "name": "Фальшивый родственник",
     "team": "minion",
     "ability": "Вступление: выберите добрую роль, отсутствующую в игре. До конца игры вы можете определяться как эта роль.",
-    "image": "https://andrewpiskunov.github.io/clocktower-custom-icons/icons/svadebnyy_aferist.svg"
+    "image": "https://andrewpiskunov.github.io/clocktower-custom-icons/icons/falshivyy_rodstvennik.svg"
   },
   {
     "id": "razluchnik",

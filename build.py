@@ -188,13 +188,13 @@ INNER = {
         '<line x1="76" y1="44" x2="87" y2="42"/>'
         '<line x1="76" y1="52" x2="88" y2="55"/>'
     ),
-    # 20. Свадебный аферист — карнавальная маска
-    "svadebnyy_aferist": (
-        '<path d="M18 42 Q18 30 34 32 Q50 36 66 32 Q82 30 82 42 Q82 60 64 62 Q50 56 36 62 Q18 60 18 42 Z"/>'
-        '<ellipse cx="36" cy="44" rx="7" ry="5"/>'
-        '<ellipse cx="64" cy="44" rx="7" ry="5"/>'
-        '<path d="M50 34 L46 24"/>'
-        '<path d="M50 34 L54 24"/>'
+    # 20. Фальшивый родственник — поддельный семейный герб с маской
+    "falshivyy_rodstvennik": (
+        '<path d="M50 20 L80 30 L80 54 Q80 78 50 90 Q20 78 20 54 L20 30 Z"/>'
+        '<path d="M34 50 Q34 44 42 45 Q50 48 58 45 Q66 44 66 50 Q66 58 57 59 Q50 55 43 59 Q34 58 34 50 Z"/>'
+        '<circle cx="42" cy="50" r="2.5"/>'
+        '<circle cx="58" cy="50" r="2.5"/>'
+        '<line x1="50" y1="64" x2="50" y2="74"/>'
     ),
     # 21. Разлучник — разорванное надвое сердце
     "razluchnik": (
@@ -414,10 +414,10 @@ ROLES = [
         "reminders": ["Должен обвинить", "Цель обвинения", "Может умереть"], "setup": False,
     },
     {
-        "id": "svadebnyy_aferist", "name": "Свадебный аферист", "team": "minion",
+        "id": "falshivyy_rodstvennik", "name": "Фальшивый родственник", "team": "minion",
         "ability": "Вступление: выберите добрую роль, отсутствующую в игре. До конца игры вы можете определяться как эта роль.",
         "firstNight": 44, "otherNight": 0,
-        "firstNightReminder": "Свадебный аферист выбирает добрую роль не в игре. Запомните её и поставьте «Ложная роль».",
+        "firstNightReminder": "Фальшивый родственник выбирает добрую роль не в игре. Запомните её и поставьте «Ложная роль».",
         "otherNightReminder": "",
         "reminders": ["Ложная роль"], "setup": False,
     },
@@ -511,10 +511,11 @@ def main():
         svg = wrap_svg(INNER[role["id"]], COLORS[role["team"]])
         embedded.append(build_role(role, data_uri(svg)))
 
-    with open(os.path.join(HERE, "poka_smert_ne_razluchit_nas_pocket_grimoire_with_embedded_images.json"),
-              "w", encoding="utf-8") as f:
-        json.dump(embedded, f, ensure_ascii=False, indent=2)
-        f.write("\n")
+    for fname in ("poka_smert_ne_razluchit_nas_pocket_grimoire_with_embedded_images.json",
+                  "poka_smert_ne_razluchit_nas_pocket_grimoire_with_icons.json"):
+        with open(os.path.join(HERE, fname), "w", encoding="utf-8") as f:
+            json.dump(embedded, f, ensure_ascii=False, indent=2)
+            f.write("\n")
 
     # 3) Внешний (external) JSON — image указывает на отдельные SVG-файлы
     external = [META]
